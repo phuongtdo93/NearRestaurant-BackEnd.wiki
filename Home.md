@@ -17,6 +17,6 @@ The API documentation of technologies, that are applied in the product, and the 
 ![class diagram](https://github.com/phuongtdo93/NearRestaurant-BackEnd/assets/118146780/47aeb1ff-3498-4ea3-926c-653301017d19)
 
 ## Applied Technologies
-NodeJS
-MongoDB
+* NodeJS
+* MongoDB
 
